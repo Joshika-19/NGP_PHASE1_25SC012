@@ -1,7 +1,18 @@
-1.By using escape sequence:
-
+1.BY USING ESCAPE SEQUENCE:
 class main{
     public static void main(String[]args){
         System.out.print("NGP \"CS\" BATCH");
+    }
+}
+2.UNIT DIGIT:
+   1234 % 10 = 4
+   456 % 10 = 6
+
+import java.util.*;
+class main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int a = obj.nextInt();
+        System.out.print(a%10);
     }
 }
