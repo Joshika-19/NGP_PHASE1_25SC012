@@ -16,3 +16,12 @@ class main{
         System.out.print(a%10);
     }
 }
+3.FLOATING VALUE:
+import java.util.*;
+class main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        float  a = obj.nextFloat();
+        System.out.print("A = " + a);
+    }
+}
