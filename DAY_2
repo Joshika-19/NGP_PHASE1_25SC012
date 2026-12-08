@@ -34,3 +34,16 @@ class main{
         System.out.printf("%.2f",f);
     }
 }
+
+ float f = 1.9689f;
+ System.out.printf("%.2f",f);
+
+4.GETTING A CHARACTER:
+import java.util.*;
+class main{
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        char ch = obj.next().charAt(0);
+        System.out.print(ch);
+    }
+}
