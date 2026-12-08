@@ -73,3 +73,115 @@ class main{
           System.out.print(b + " is greater" );
     }
 }
+7.NATURE OF A NUMBER:
+import java.util.*;
+class main{
+    public static void main (String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      if(a>0){
+          System.out.print(" Positive");
+      }
+      else if(a<0){
+          System.out.print(" Negative" );
+      }
+      else
+          System.out.print("Zero");
+    }
+}
+8.DIVISIBLE BY 3;
+import java.util.*;
+class main{
+    public static void main (String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      if(a%3==0){
+          System.out.print("DIVISIBLE BY 3");
+      }
+      else{
+          System.out.print("NOT DIVISIBLE BY 3 AND REMAINDER IS " + (a%3));
+      }
+    }
+}
+(OR)
+import java.util.*;
+class main{
+    public static void main (String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      int b = a%3;
+      if(b==0){
+          System.out.print("DIVISIBLE BY 3");
+      }
+      else{
+          System.out.printf("NOT DIVISIBLE BY 3 AND REMAINDER IS %d ", b);
+      }
+    }
+}
+9.DIVISIBLE BY TWO NUMBERS:
+import java.util.*;
+class main{
+    public static void main (String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      if(a % 3 == 0 && a % 5 == 0){
+          System.out.print("HiHello");
+      }
+      else if(a % 5 == 0){
+          System.out.print("Hello");
+      }
+      else if(a%3==0)
+          System.out.print("Hi");
+      else
+          System.out.print("Invalid");
+          
+    }
+}
+(OR)
+import java.util.*;
+class main{
+    public static void main (String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      if(a % 3 == 0 ){
+          System.out.print("Hi");
+      }
+      if(a % 5 == 0){
+          System.out.print("Hello");
+      }
+    }
+}
+10.LEAP OR NON LEAP YEAR INCLUDING CENTURY YEARS:
+import java.util.*;
+class main{
+    public static void main (String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      if(a % 400 == 0 || (a % 4 == 0 && a % 100!=0)){
+          System.out.print("LEAP YEAR");
+      }
+      else{
+          System.out.print("NOT A LEAP YEAR");
+      }
+    }
+}
+11.UNITS:
+import java.util.*;
+class main{
+    public static void main (String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int u = sc.nextInt();
+      if(u<=100){
+          System.out.print(u*10);
+      }
+      else if(u<=200){
+          System.out.print(1000 + (200- u)*15);
+      }
+      else if(u<=300){
+          System.out.print(2500+(300 - u)*20);
+      }
+      else{
+          System.out.print(1000 + 1500 + 2000 + (u-300)*25);
+      }
+    }
+}
