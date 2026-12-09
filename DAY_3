@@ -140,7 +140,24 @@ class main{
       
     }
 }
-9.SUM OF DIGIT:
+9.COUNT THE NUMBER OF DIGITS:
+import java.util.*;
+ public class Main
+ {
+	public static void main(String[] args) {
+	    Scanner obj = new Scanner(System.in);
+	    int n = obj.nextInt();
+	    int count=0;
+	    
+	    while(n!=0){
+	        n=n/10;
+	        count++;
+	    }
+	    System.out.print(count);
+	   }
+ }
+
+10.SUM OF DIGIT:
 import java.util.*;
 class main{
     public static void main (String[] args) {
@@ -156,5 +173,41 @@ class main{
       System.out.print(sum);      
     }
 }
-
+11.REVERSE THE NUMBER:
+import java.util.*;
+class main{
+    public static void main (String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int n = sc.nextInt();
+      int sum = 0;
+      int d;
+      while(n!=0){
+          d = n%10;//345%10=4
+          sum = sum*10 + d;//sum = 0*10+4 = 5
+          n = n/10;//345/10=34
+      } 
+      System.out.print(sum);
+      
+      
+    }
+}
+12.COUNT THE OCCURENCE OF A NUMBER:
+import java.util.*;
+class main{
+    public static void main (String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int n = sc.nextInt();
+      int s = sc.nextInt();
+      int count = 0,d;
+      while(n!=0){
+          d = n%10;
+          if(d==s){
+              count++;
+          }
+          n = n/10;
+      } 
+      System.out.print(count);
+    }
+}
+13.
 
